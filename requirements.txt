@@ -1,0 +1,16 @@
+# Quizlytics Dependencies
+# Core Python packages required to run the application
+
+# GUI Framework (usually included with Python)
+# tkinter - Built-in with Python, no pip install needed
+
+# Data Visualization
+matplotlib>=3.5.0
+
+# Numerical Computing
+numpy>=1.21.0
+
+# Database (usually included with Python)
+# sqlite3 - Built-in with Python, no pip install needed
+
+
